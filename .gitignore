@@ -1,0 +1,25 @@
+# Data files
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+
+# Excel workbooks
+*.xlsx
+*.xls
+*.xlsm
+
+# Power BI reports
+*.pbix
+
+# Python cache
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment and secrets
+.env
